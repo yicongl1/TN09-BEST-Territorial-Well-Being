@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">BEST — Territorial System Balance</title>
+  <desc id="desc">A dark emerald research banner combining an urban grid, connected territorial systems, and data visualization motifs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030a07"/><stop offset="1" stop-color="#092719"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#16834a" stroke-opacity=".24" stroke-width="1"/></pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e676" stop-opacity="0"/><stop offset=".5" stop-color="#00e676" stop-opacity=".9"/><stop offset="1" stop-color="#00e676" stop-opacity="0"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="328" rx="17" fill="none" stroke="#1eaa5c" stroke-opacity=".75"/>
+  <g fill="none" stroke="#1bd879" stroke-opacity=".28">
+    <path d="M690 0C720 55 640 85 710 130S760 215 690 330" stroke-width="2"/>
+    <path d="M760 0C820 60 735 100 800 155S850 250 780 330"/>
+    <path d="M840 0C900 65 820 105 880 165S930 250 860 330"/>
+    <path d="M920 0C980 60 900 120 960 175S1000 255 940 330"/>
+    <path d="M1010 0C1060 65 990 115 1050 175S1090 250 1030 330"/>
+    <path d="M660 80L1160 80M650 145L1180 145M660 220L1160 220M650 285L1180 285"/>
+  </g>
+  <g stroke="#22e985" stroke-width="1.5" fill="#062415">
+    <circle cx="710" cy="130" r="6"/><circle cx="800" cy="155" r="6"/><circle cx="880" cy="165" r="6"/><circle cx="960" cy="175" r="6"/><circle cx="1050" cy="175" r="6"/>
+    <circle cx="690" cy="220" r="4"/><circle cx="860" cy="250" r="4"/><circle cx="1030" cy="250" r="4"/>
+  </g>
+  <g opacity=".32" fill="#00e676" font-family="monospace" font-size="12">
+    <text x="900" y="45">TERRITORIAL SYSTEM / 01</text><text x="970" y="305">MULTI-SCALE MODEL / 02</text>
+    <text x="690" y="305">DATA · INDICATORS · WELL-BEING</text>
+  </g>
+  <text x="72" y="76" fill="#66efa2" font-family="monospace" font-size="14" letter-spacing="4">UTC / AVENUES LABORATORY / TN09</text>
+  <text x="68" y="160" fill="#e3ffed" font-family="Arial, sans-serif" font-size="70" font-weight="700" letter-spacing="3">PROJECT BEST</text>
+  <rect x="72" y="181" width="515" height="2" fill="url(#glow)"/>
+  <text x="74" y="222" fill="#9be9ba" font-family="monospace" font-size="19">TERRITORIAL SYSTEM BALANCE</text>
+  <text x="74" y="258" fill="#b6d9c4" font-family="Arial, sans-serif" font-size="16">Urban well-being · Indicators · Multi-scale decision support</text>
+  <text x="74" y="294" fill="#49db88" font-family="monospace" font-size="13">RESEARCH PORTFOLIO  //  YICONG LI  //  2024—2025</text>
+  <rect x="72" y="316" width="1056" height="2" fill="url(#glow)" opacity=".7"/>
+</svg>
