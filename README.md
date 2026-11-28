@@ -28,7 +28,26 @@
   <sub>Overview of the work carried out during the internship · 实习期间研究工作的整体流程</sub>
 </div>
 
+## Research outputs · Résultats de recherche · 研究成果
 
+<div align="center">
+  <img src="assets/best-research-evidence.svg" width="100%" alt="BEST research outputs: 560 articles across three themes, two indicator frameworks, and 22 OECD indicators explored" />
+</div>
+
+### Correlation analysis · Analyse des corrélations · 相关性分析
+
+The repository includes three generated heatmaps: all countries, high-income countries, and upper-middle-income countries. The figures are produced by the reproducible Python analysis in [05-indicateurs/analyse-correlations](05-indicateurs/analyse-correlations).
+
+<div align="center">
+  <img src="05-indicateurs/analyse-correlations/figures/heatmap-tous-pays.png" width="88%" alt="Correlation heatmap for all countries in the OECD Better Life Index analysis" />
+  <br />
+  <sub>All countries · Ensemble des pays · 全部国家</sub>
+</div>
+
+- [High-income countries heatmap](05-indicateurs/analyse-correlations/figures/heatmap-pays-hauts-revenus.png)
+- [Upper-middle-income countries heatmap](05-indicateurs/analyse-correlations/figures/heatmap-pays-revenus-intermediaires.png)
+
+<sub>Indicator counts are presented as recorded in the project documentation. The territorial framework contains approximately 170 indicators; the OECD Better Life Index framework is organized around 11 dimensions. The correlation analysis explores 22 OECD indicators.</sub>
 
 ---
 
