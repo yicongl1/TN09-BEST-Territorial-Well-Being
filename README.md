@@ -21,6 +21,15 @@
 
 </div>
 
+## Research workflow · Démarche de recherche · 研究路线
+
+<div align="center">
+  <img src="assets/best-research-workflow.svg" width="100%" alt="BEST research workflow: PRISMA reviews, indicator frameworks, correlation analysis, and conceptual modelling" />
+  <sub>Overview of the work carried out during the internship · 实习期间研究工作的整体流程</sub>
+</div>
+
+
+
 ---
 
 # Projet BEST — Modèle territorial équilibré multi-échelle et bien-être urbain
