@@ -39,13 +39,15 @@
 The repository includes three generated heatmaps: all countries, high-income countries, and upper-middle-income countries. The figures are produced by the reproducible Python analysis in [05-indicateurs/analyse-correlations](05-indicateurs/analyse-correlations).
 
 <div align="center">
-  <img src="05-indicateurs/analyse-correlations/figures/heatmap-tous-pays.png" width="88%" alt="Correlation heatmap for all countries in the OECD Better Life Index analysis" />
-  <br />
+  <img src="05-indicateurs/analyse-correlations/figures/heatmap-tous-pays.png" width="100%" alt="Correlation heatmap for all countries in the OECD Better Life Index analysis" />
   <sub>All countries · Ensemble des pays · 全部国家</sub>
+  <br /><br />
+  <img src="05-indicateurs/analyse-correlations/figures/heatmap-pays-hauts-revenus.png" width="100%" alt="Correlation heatmap for high-income countries" />
+  <sub>High-income countries · Pays à hauts revenus · 高收入国家</sub>
+  <br /><br />
+  <img src="05-indicateurs/analyse-correlations/figures/heatmap-pays-revenus-intermediaires.png" width="100%" alt="Correlation heatmap for upper-middle-income countries" />
+  <sub>Upper-middle-income countries · Pays à revenus intermédiaires supérieurs · 中高收入国家</sub>
 </div>
-
-- [High-income countries heatmap](05-indicateurs/analyse-correlations/figures/heatmap-pays-hauts-revenus.png)
-- [Upper-middle-income countries heatmap](05-indicateurs/analyse-correlations/figures/heatmap-pays-revenus-intermediaires.png)
 
 <sub>Indicator counts are presented as recorded in the project documentation. The territorial framework contains approximately 170 indicators; the OECD Better Life Index framework is organized around 11 dimensions. The correlation analysis explores 22 OECD indicators.</sub>
 
