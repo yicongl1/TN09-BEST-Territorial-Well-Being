@@ -1,3 +1,17 @@
+<div align="center">
+  <img src="assets/best-research-banner.svg" width="100%" alt="BEST — Territorial System Balance research banner" />
+  <br />
+  <img src="https://img.shields.io/badge/RESEARCH-TERRITORIAL%20SYSTEMS-00C853?style=for-the-badge&labelColor=07130B" alt="Territorial systems research" />
+  <img src="https://img.shields.io/badge/METHOD-PRISMA-00C853?style=for-the-badge&labelColor=07130B" alt="PRISMA systematic review" />
+  <img src="https://img.shields.io/badge/FOCUS-URBAN%20WELL--BEING-00C853?style=for-the-badge&labelColor=07130B" alt="Urban well-being" />
+  <br /><br />
+  <strong>RESEARCH PORTFOLIO · RECHERCHE · 研究项目</strong>
+  <br />
+  <a href="#fr">Français</a> &nbsp; // &nbsp; <a href="#zh">中文</a>
+</div>
+
+---
+
 # Projet BEST — Modèle territorial équilibré multi-échelle et bien-être urbain
 
 **Stage de fin d'études (UV TN09)** · Université de Technologie de Compiègne (UTC)
