@@ -10,6 +10,17 @@
   <a href="#fr">Français</a> &nbsp; // &nbsp; <a href="#zh">中文</a>
 </div>
 
+<div align="center">
+
+| **560** | **3** | **2** | **22** |
+|:---:|:---:|:---:|:---:|
+| Articles reviewed | Systematic literature reviews | Indicator frameworks | OECD indicators explored |
+| 文献分析数量 | 系统性文献综述 | 指标体系 | OECD 分析指标 |
+
+<sub>Research outputs from the six-month BEST internship · BEST 六个月实习研究成果</sub>
+
+</div>
+
 ---
 
 # Projet BEST — Modèle territorial équilibré multi-échelle et bien-être urbain
